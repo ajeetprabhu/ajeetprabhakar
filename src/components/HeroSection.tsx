@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
+import { FileText } from 'lucide-react';
 import ajeetPhoto from "../assets/Ajeet Prabhakar_.png";
 
 export const HeroSection = () => {
@@ -123,6 +124,7 @@ export const HeroSection = () => {
       >
         <svg width="64" height="64" viewBox="0 0 64 64" fill="none" className="opacity-15 stroke-white">
           <circle cx="32" cy="32" r="30" strokeWidth="0.5" strokeDasharray="3 3" />
+          <circle cx="32" cy="32" r="2" fill="white" opacity="0.1" />
           <path d="M32 2v60M2 32h60" strokeWidth="0.5" />
         </svg>
       </motion.div>
@@ -138,29 +140,37 @@ export const HeroSection = () => {
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
-              className="inline-flex items-center gap-2.5 px-4.5 py-2 rounded-full bg-white/[0.02] border border-white/[0.06] backdrop-blur-sm shadow-[0_4px_20px_rgba(0,0,0,0.4)]"
+              className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.02] border border-white/[0.08] backdrop-blur-sm shadow-[0_4px_20px_rgba(0,0,0,0.4)]"
             >
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#22D3EE] opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#22D3EE]"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#10B981] opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#10B981]"></span>
               </span>
-              <span className="text-[10px] tracking-[0.2em] uppercase text-neutral-300 font-display font-medium">
-                🟢 Available for Product Design Opportunities
+              <span className="text-[10px] tracking-[0.25em] uppercase text-neutral-300 font-display font-medium">
+                Available for projects
               </span>
             </motion.div>
 
             {/* Typography with Reveal Animation */}
-            <div className="space-y-5">
+            <div className="space-y-4">
+              <motion.div 
+                variants={fadeInUp}
+                custom={0.5}
+                initial="hidden"
+                animate="visible"
+                className="text-xs sm:text-sm tracking-[0.25em] font-semibold text-[#22D3EE] uppercase"
+              >
+                Hey, you found me !
+              </motion.div>
               <motion.h1 
                 variants={fadeInUp}
                 custom={1}
                 initial="hidden"
                 animate="visible"
-                className="text-4xl sm:text-5xl md:text-[52px] font-display font-black text-white tracking-tight leading-[1.15] uppercase"
+                className="text-5xl sm:text-6xl md:text-7xl font-display font-black text-white tracking-tight leading-[1.1] uppercase"
               >
-                Designing products <br />
-                that bridge <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#22D3EE] to-[#6366F1] drop-shadow-[0_0_20px_rgba(34,211,238,0.2)] font-black">digital experiences</span> <br />
-                and <span className="underline decoration-[#6366F1]/30 decoration-wavy underline-offset-8">physical innovation</span>.
+                I am <span className="text-[#22D3EE]">Ajeet</span> <br />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#22D3EE] via-[#6366F1] to-[#EC4899] drop-shadow-[0_0_20px_rgba(34,211,238,0.15)] font-black">Prabhakar</span>
               </motion.h1>
               
               <motion.p 
@@ -170,31 +180,34 @@ export const HeroSection = () => {
                 animate="visible"
                 className="text-base sm:text-lg text-neutral-400 font-sans max-w-xl font-light leading-relaxed pt-2"
               >
-                Product Designer specializing in Product Design, UX, Industrial Design, 3D Experiences, and Emerging Technology.
+                A Product Designer turning bold ideas into <span className="text-[#22D3EE] font-semibold">futuristic digital and physical experiences</span>.
               </motion.p>
             </div>
 
-            {/* Staggered Action buttons */}
+            {/* Resume and Philosophy Row */}
             <motion.div 
               variants={fadeInUp}
               custom={3}
               initial="hidden"
               animate="visible"
-              className="pt-4 flex flex-wrap gap-4 items-center w-full"
+              className="pt-6 flex flex-wrap gap-8 items-center w-full"
             >
-              <button 
-                onClick={() => scrollToSection('projects')}
-                className="group relative inline-flex items-center justify-center px-7 h-12 bg-white text-black font-display text-[11px] font-bold tracking-[0.15em] uppercase hover:bg-transparent hover:text-white border border-white transition-all duration-300 rounded-sm shadow-[0_0_15px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(34,211,238,0.25)]"
+              <a 
+                href="/Ajeet prabhakar Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative inline-flex items-center justify-center gap-2 px-6 h-12 bg-white text-black font-display text-[11px] font-bold tracking-[0.15em] uppercase hover:bg-white/90 transition-all duration-300 rounded-sm shadow-[0_0_15px_rgba(255,255,255,0.15)]"
               >
-                <span>Explore My Work</span>
-              </button>
-              
-              <button 
-                onClick={() => scrollToSection('contact')}
-                className="group relative inline-flex items-center justify-center px-7 h-12 bg-gradient-to-r from-[#22D3EE] to-[#6366F1] text-white font-display text-[11px] font-bold tracking-[0.15em] uppercase border border-transparent transition-all duration-300 rounded-sm shadow-[0_0_15px_rgba(99,102,241,0.2)] hover:scale-[1.02] hover:shadow-[0_0_25px_rgba(34,211,238,0.35)]"
-              >
-                <span>Schedule a Call</span>
-              </button>
+                <FileText className="w-4 h-4 text-black" />
+                <span>Resume</span>
+              </a>
+
+              <div className="flex flex-col text-left pl-6 border-l border-white/10">
+                <span className="text-[9px] font-display font-bold tracking-[0.25em] text-neutral-500 uppercase">Philosophy</span>
+                <span className="text-xs text-neutral-400 italic mt-1 font-sans">
+                  "My Career is a product and I'm the business."
+                </span>
+              </div>
             </motion.div>
             
           </div>

@@ -15,10 +15,10 @@ export const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { name: 'Dashboard', path: '/' },
-    { name: 'Skills', path: '/#skills' },
-    { name: 'Works', path: '/#projects' },
-    { name: 'Contact', path: '/#contact' },
+    { name: 'DASHBOARD', path: '/' },
+    { name: 'SKILLS', path: '/#skills' },
+    { name: 'PROJECTS', path: '/#projects' },
+    { name: 'CONTACT', path: '/#contact' },
   ];
 
   return (
@@ -43,6 +43,8 @@ export const Navbar = () => {
               <a
                 key={link.name}
                 href={link.path}
+                target={link.external ? "_blank" : undefined}
+                rel={link.external ? "noopener noreferrer" : undefined}
                 className="text-sm font-display tracking-widest uppercase text-muted-foreground hover:text-foreground transition-colors relative group"
               >
                 {link.name}
