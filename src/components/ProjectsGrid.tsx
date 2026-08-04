@@ -14,6 +14,7 @@ import droneChargingVideo from '../assets/Projects/3D animation/Drone Charging a
 import dashWirelessVideo from '../assets/Projects/3D animation/Dash Dynamic Wireless Charging system.mp4';
 import twoWheelerVideo from '../assets/Projects/3D animation/2 wheeler Charging Setup.mp4';
 import fourWheelerVideo from '../assets/Projects/3D animation/4 wheeler  wireless setup animation.mkv';
+import carRendersImage from '../assets/Projects/3D Renders Cars_opt.jpg';
 
 const CATEGORIES = [
   'All',
@@ -21,6 +22,7 @@ const CATEGORIES = [
   'UI&UX',
   '3D Animation',
   'Motion Graphics',
+  '3D Renders & Visuals',
   'Product design and Industrial Design'
 ];
 
@@ -316,6 +318,17 @@ export const ProjectsGrid = () => {
       shortDescription: 'Premium wall-mounted wireless charging system for residential and commercial spaces.',
       impact: 'Winner, Design Concept',
       duration: '10 Weeks'
+    },
+    { 
+      id: 12, 
+      title: '3D Renders Cars', 
+      category: '3D Renders & Visuals', 
+      colSpan: 'lg:col-span-12', 
+      rowSpan: 'lg:row-span-2',
+      image: carRendersImage,
+      shortDescription: 'High-fidelity 3D automotive concepts, studio lighting setup, shader optimization, and photorealistic rendering.',
+      impact: 'Photorealistic Visuals',
+      duration: '3 Weeks'
     },
   ];
 

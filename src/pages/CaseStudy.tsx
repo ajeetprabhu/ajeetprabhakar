@@ -12,6 +12,7 @@ import droneChargingVideo from '../assets/Projects/3D animation/Drone Charging a
 import dashWirelessVideo from '../assets/Projects/3D animation/Dash Dynamic Wireless Charging system.mp4';
 import twoWheelerVideo from '../assets/Projects/3D animation/2 wheeler Charging Setup.mp4';
 import fourWheelerVideo from '../assets/Projects/3D animation/4 wheeler  wireless setup animation.mkv';
+import carRendersImage from '../assets/Projects/3D Renders Cars_opt.jpg';
 
 const CaseStudy = () => {
   const { id } = useParams();
@@ -116,6 +117,15 @@ const CaseStudy = () => {
       timeline: '10 Weeks',
       tools: ['SolidWorks', 'Blender', 'Keyshot', 'Illustrator'],
       imageUrl: wallUnitImage,
+    },
+    '12': {
+      title: '3D Renders Cars',
+      subtitle: 'Photorealistic Automotive Visualizations & Rendering',
+      description: 'A detailed exploration of automotive lighting and material shaders in 3D space. This project showcases intricate lighting rigs, multi-layered car paint materials, realistic tire textures, and advanced post-processing setups designed to simulate real studio and environment photography.',
+      role: '3D Artist & Visualizer',
+      timeline: '3 Weeks',
+      tools: ['Blender', 'Keyshot', 'Photoshop'],
+      imageUrl: carRendersImage,
     },
     default: {
       title: 'Project ' + id,

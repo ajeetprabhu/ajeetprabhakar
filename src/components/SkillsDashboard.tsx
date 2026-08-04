@@ -60,7 +60,8 @@ export const SkillsDashboard = () => {
       color: "blue",
       projects: [
         { id: 5, title: "Cluix Product Animation" },
-        { id: 6, title: "Drone Charging at PGCIL" }
+        { id: 6, title: "Drone Charging at PGCIL" },
+        { id: 12, title: "3D Renders Cars" }
       ]
     },
     { 

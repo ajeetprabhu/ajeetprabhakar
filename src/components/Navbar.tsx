@@ -19,6 +19,7 @@ export const Navbar = () => {
     { name: 'SKILLS', path: '/#skills' },
     { name: 'PROJECTS', path: '/#projects' },
     { name: 'CONTACT', path: '/#contact' },
+    { name: 'RESUME', path: '/Ajeet prabhakar Resume.pdf', external: true },
   ];
 
   return (
