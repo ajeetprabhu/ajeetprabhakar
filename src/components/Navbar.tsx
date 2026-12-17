@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import apLogo from '../assets/Ap Logo-02.png';
+import apLogo from '../assets/LOGO.png';
 
 export const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -33,7 +33,7 @@ export const Navbar = () => {
           <img 
             src={apLogo} 
             alt="AP Logo" 
-            className="h-8 w-auto object-contain brightness-0 invert" 
+            className="h-8 w-auto object-contain" 
           />
           <span>AJEET PRABHAKAR</span>
         </Link>
